@@ -1,0 +1,6 @@
+Config = {
+ namescript ="galaxy"
+ logoscript ="107028927186118"
+ tacgia = "skibidimientay"
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
